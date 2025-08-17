@@ -1,0 +1,10 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --ogs-green: #0f8a3b; }
+body { @apply bg-white text-gray-900; }
+.btn { @apply inline-flex items-center gap-2 px-4 py-2 rounded-xl shadow-sm border border-gray-200 hover:shadow-md; }
+.btn-primary { @apply bg-[var(--ogs-green)] text-white hover:opacity-95; }
+.card { @apply rounded-2xl border border-gray-200 shadow-sm p-6; }
